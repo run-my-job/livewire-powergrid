@@ -1,15 +1,10 @@
 name: Test Build
 
-on:
-  push:
-    branches:
-      - "**"
-  pull_request:
-    types: [ ready_for_review, synchronize, opened ]
+on: push
 
 jobs:
   test-build:
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
